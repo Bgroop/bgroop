@@ -1,0 +1,32 @@
+:root{
+  --cream:#EFEEE9;
+  --ink:#0B0B0B;
+  --stone:#D9D7CF;
+  --yellow:#F4EE4E;
+  --celeste:#00BBFF;
+  --mint:#6BE3C9;
+  --violet:#A66FE0;
+  --pink:#E84393;
+  --orange:#FF7A3D;
+  --orbita:#5CE1E6;
+  --blue:#4D86FF;
+
+  --line-dark:rgba(11,11,11,.16);
+  --line-light:rgba(239,238,233,.16);
+  --muted-dark:rgba(11,11,11,.62);
+  --muted-light:rgba(239,238,233,.62);
+
+  --brand:var(--yellow);
+  --surface-page:var(--cream);
+  --surface-dark:var(--ink);
+  --surface-placeholder:var(--stone);
+  --text-on-light:var(--ink);
+  --text-on-dark:var(--cream);
+  --text-muted-on-light:var(--muted-dark);
+  --text-muted-on-dark:var(--muted-light);
+  --agency-bfloow:var(--mint);
+  --agency-bbrand:var(--violet);
+  --agency-bigtoria:var(--pink);
+  --agency-orbita:var(--orbita);
+  --agency-aerolab:var(--blue);
+}
